@@ -30,12 +30,3 @@ Both models clearly beat the baseline. Some Legendary Pokémon are still missed,
 ## Overfitting
 
 A larger neural network (two hidden layers of 64 neurons) is trained one epoch at a time. The plot of training loss vs test loss shows that training loss keeps dropping as the network fits the training data, while test loss levels off or begins to rise. Bigger or longer training is not always better on new data.
-
-## How to run
-
-1. Open `PK-LG_PJ.ipynb` in Jupyter or Google Colab.
-2. Install the requirements:
-   ```
-   pip install pandas numpy matplotlib seaborn scikit-learn kagglehub
-   ```
-3. Run the cells in order. The notebook loads `Pokemon.csv` with `kagglehub`.
